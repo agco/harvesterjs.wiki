@@ -1,4 +1,4 @@
-# Welcome to the harvest wiki!
+# Welcome to the harvester.js wiki!
 
 ## Recipes
 * Register mongo oplog event handler
